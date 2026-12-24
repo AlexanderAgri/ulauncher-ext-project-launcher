@@ -1,9 +1,9 @@
 {
   "required_api_version": "^2.0.0",
   "name": "Personal Project Launcher",
-  "description": "Quick launch Java projects with Git, Sonar, and IDEs",
+  "description": "Quick open projects in Zed",
   "developer_name": "Ansori, M.",
-  "icon": "images/icon.png",
+  "icon": "images/visual-studio-code-icon.png",
   "main_path": "main.py",
   "preferences": [
     {
@@ -19,58 +19,6 @@
       "name": "Base Projects Directories",
       "default_value": "$HOME, ~/Downloads, !~/Movies",
       "description": "Separate with commas. Use '!' prefix to disable a path."
-    },
-    {
-      "id": "terminal_emulator",
-      "type": "select",
-      "name": "Terminal Emulator",
-      "description": "Select your terminal emulator",
-      "default_value": "gnome-terminal",
-      "options": [
-        {"text": "Gnome (gnome-terminal)", "value": "gnome-terminal"},
-        {"text": "Xfce (xfce4-terminal)", "value": "xfce4-terminal"},
-        {"text": "KDE Terminal (konsole)", "value": "konsole"},
-        {"text": "Terminator (terminator)", "value": "terminator"}
-      ]
-    },
-    {
-      "id": "idea_bin",
-      "type": "input",
-      "name": "IntelliJ Path",
-      "default_value": "/home/bin/idea",
-      "description": "Full path to the IntelliJ IDEA executable (bin/idea)"
-    },
-    {
-      "id": "git_tool",
-      "type": "input",
-      "name": "Git Tool Path",
-      "default_value": "$HOME/.local/share/ulauncher/extensions/com.github.oriewancu.ulauncher-ext-project-launcher/script/git-tool.sh",
-      "description": "The absolute path to your git-tool.sh script"
-    },
-    {
-      "id": "sonar_version",
-      "type": "select",
-      "name": "SonarQube Version",
-      "description": "Select your SonarQube instance",
-      "default_value": "sonar_89",
-      "options": [
-        {"text": "SonarQube 8.9 LTS", "value": "sonar_89"},
-        {"text": "SonarQube Latest", "value": "sonar_latest"}
-      ]
-    },
-    {
-      "id": "sonar_url",
-      "type": "input",
-      "name": "Sonar URL",
-      "default_value": "http://localhost:9000",
-      "description": "Server URL for the selected SonarQube version"
-    },
-    {
-      "id": "sonar_token",
-      "type": "input",
-      "name": "Sonar Token",
-      "default_value": "",
-      "description": "Access token for the selected SonarQube"
     }
   ]
 }
